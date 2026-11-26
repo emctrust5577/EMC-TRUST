@@ -1,5 +1,1 @@
 vercel --prod
-
-npx vercel --prod
-
-npm run dev
